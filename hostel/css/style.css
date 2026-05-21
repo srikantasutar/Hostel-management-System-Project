@@ -48,9 +48,9 @@ a:hover {
 /****************************
 *      Buttons        *
 ****************************/
-.btn {
+/* .btn {
   font-family: 'Oswald', sans-serif;
-}
+} */
 .btn i {
   position: relative;
   top: -2px;
